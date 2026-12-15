@@ -3,5 +3,6 @@ class solution:
     def isAnagram(self, s: str, t: str) -> bool:
         return Counter(s)==Counter(t)
 obj=solution()   
+
 print(obj.isAnagram("apple","mango"))
 print(obj.isAnagram("eat","tea"))       
